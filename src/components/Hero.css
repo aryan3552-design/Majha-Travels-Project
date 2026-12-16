@@ -1,0 +1,91 @@
+/* The background photo for the homepage banner */
+.hero {
+  background: url("https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=1600&q=80") center / cover no-repeat;
+}
+
+/* A dark blue layer over the photo so the white text is easy to read */
+.hero-overlay {
+  background: linear-gradient(rgba(8, 44, 107, 0.65), rgba(8, 44, 107, 0.88));
+  display: flex;
+  align-items: center;
+  min-height: 560px;
+  padding: 60px 0;
+}
+
+.hero-content {
+  color: var(--white);
+  text-align: center;
+}
+
+.hero-content h1 {
+  font-size: 2.8rem;
+  margin-bottom: 10px;
+}
+
+.hero-content > p {
+  font-size: 1.1rem;
+  margin-bottom: 30px;
+  opacity: 0.95;
+}
+
+/* The white search box */
+.search-panel {
+  background: var(--white);
+  color: var(--text-dark);
+  border-radius: var(--radius);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+  padding: 20px;
+  max-width: 980px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  border-bottom: 1px solid #e1e6f0;
+  margin-bottom: 18px;
+}
+
+.tab {
+  background: none;
+  border: none;
+  border-bottom: 3px solid transparent;
+  padding: 12px 18px;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  cursor: pointer;
+  margin-bottom: -1px;
+}
+
+.tab:hover {
+  color: var(--brand-blue);
+}
+
+/* The selected tab */
+.tab.active {
+  color: var(--brand-blue);
+  border-bottom-color: var(--brand-orange);
+}
+
+/* Smaller screens: shorter banner, smaller heading */
+@media (max-width: 768px) {
+  .hero {
+    background-position: 60% center;
+  }
+
+  .hero-overlay {
+    min-height: auto;
+    padding: 50px 0;
+  }
+
+  .hero-content h1 {
+    font-size: 2rem;
+  }
+
+  .search-panel {
+    padding: 14px;
+  }
+}

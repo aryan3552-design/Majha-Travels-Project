@@ -1,0 +1,20 @@
+.app-wrapper {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.app-wrapper main {
+  flex: 1;
+}
+
+.not-found {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.not-found h1 {
+  color: var(--brand-blue);
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
