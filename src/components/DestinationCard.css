@@ -1,0 +1,26 @@
+.destination-image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.destination-body {
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.destination-body h3 {
+  color: var(--brand-blue);
+}
+
+.destination-desc {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  flex-grow: 1;
+}
+
+.destination-body .btn {
+  align-self: flex-start;
+}

@@ -1,0 +1,43 @@
+.flight-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 20px 24px;
+  margin-bottom: 16px;
+}
+
+.flight-airline {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 180px;
+}
+
+.flight-airline strong {
+  color: var(--brand-blue);
+  font-size: 1.1rem;
+}
+
+/* Departure time, duration and arrival time sit side by side */
+.flight-time {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+.flight-price {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 6px;
+}
+
+@media (max-width: 600px) {
+  .flight-price {
+    align-items: flex-start;
+  }
+}
