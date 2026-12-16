@@ -1,0 +1,44 @@
+/* Make the booking popup wider and scrollable on small screens. */
+.modal-overlay .booking-box {
+  max-width: 520px;
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+.booking-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-top: 12px;
+}
+
+/* Read-only inputs look slightly grey so the user knows they cannot be edited. */
+.form-group input[readonly] {
+  background: var(--light-grey);
+  color: var(--text-muted);
+}
+
+.booking-total {
+  background: var(--light-grey);
+  border-radius: 8px;
+  padding: 12px 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 600;
+}
+
+.booking-total span:last-child {
+  color: var(--brand-blue);
+  font-size: 1.2rem;
+}
+
+.booking-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.booking-actions .btn {
+  flex: 1;
+  text-align: center;
+}
